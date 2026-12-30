@@ -2,10 +2,10 @@
   {
     "id": "0",
     "installation-path": "./AutoPlug-Client.jar",
-    "version": "11.0.6",
+    "version": "11.0.7",
     "download-url": "https://github.com/Osiris-Team/AutoPlug-Releases/raw/master/beta-builds/AutoPlug-Client.jar",
-    "sha-256": "129200ba22eaf53508be25777f36c370f08a5234f923b8ece305dca792e3a59b",
-    "file-size": 42029757,
+    "sha-256": "b66123d3f76876a6759b21793d70d0a8f6c7d6731e251cd09488ea1db0ccedbd",
+    "file-size": 42031501,
     "main-class": "com.osiris.autoplug.client.Main"
   }
 ]
